@@ -1,0 +1,58 @@
+# Array-dan-Dictionary
+# Python
+
+# Contoh Array (List)
+# Array digunakan untuk menyimpan sekumpulan data dalam satu variabel
+angka = [1, 2, 3, 4, 5]
+
+# Mengakses elemen array
+print("Elemen pertama:", angka[0])  # Output: 1
+
+# Menambahkan elemen baru
+angka.append(6)
+print("Array setelah append:", angka)  # Output: [1,2,3,4,5,6]
+
+# Menghapus elemen
+angka.remove(3)
+print("Array setelah remove:", angka)  # Output: [1, 2, 4, 5, 6]
+
+# Looping array
+for a in angka:
+    print("Nilai array:", a)
+
+
+# Contoh Dictionary
+# Dictionary digunakan untuk menyimpan data dengan format key-value
+mahasiswa = {
+    "nama": "Agus",
+    "umur": 20,
+    "jurusan": "Sistem Informasi"
+}
+
+# Mengakses nilai dengan key
+print("Nama mahasiswa:", mahasiswa["nama"])  # Output: Agus
+
+# Menambahkan item baru
+mahasiswa["semester"] = 1
+print("Dictionary setelah menambah key:", mahasiswa)  
+
+# Mengupdate nilai
+mahasiswa["umur"] = 21
+print("Dictionary setelah update umur:", mahasiswa)
+
+# Looping dictionary
+for key, value in mahasiswa.items():
+    print(f"{key}: {value}")
+
+
+# Contoh gabungan Array dan Dictionary
+# Array berisi beberapa dictionary
+data_mahasiswa = [
+    {"nama": "Aisyah", "umur": 20},
+    {"nama": "Saleha", "umur": 21},
+    {"nama": "Maya", "umur": 22}
+]
+
+# Mengakses data di array of dictionary
+for mhs in data_mahasiswa:
+    print(f"Nama: {mhs['nama']}, Umur: {mhs['umur']}")
